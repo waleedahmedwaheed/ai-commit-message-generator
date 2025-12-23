@@ -1,0 +1,12 @@
+{
+  "name": "ai-commit-message-generator",
+  "version": "1.0.0",
+  "description": "Generate clean git commit messages using AI",
+  "type": "module",
+  "scripts": {
+    "commit": "node generate_commit.js"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}
